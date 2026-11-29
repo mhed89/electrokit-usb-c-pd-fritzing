@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="46.627" height="28.346" viewBox="0 0 46.627 28.346">
+  <title>EKM047_5V_breadboard.svg</title>
+  <g id="breadboard">
+    <path d="M4.543 0 L46.195 0 C46.434 0 46.627 0.193 46.627 0.432 L46.627 27.914 C46.627 28.153 46.434 28.346 46.195 28.346 L4.543 28.346 C4.305 28.346 4.111 28.153 4.111 27.914 L4.111 0.432 C4.111 0.193 4.305 0 4.543 0 Z" fill="#1a1a1a" stroke="#000000" stroke-width="0.144"/>
+    <path d="M1.008 1.418 L20.254 1.418 C20.81 1.418 21.262 1.87 21.262 2.426 L21.262 25.92 C21.262 26.477 20.81 26.928 20.254 26.928 L1.008 26.928 C0.451 26.928 0 26.477 0 25.92 L0 2.426 C0 1.87 0.451 1.418 1.008 1.418 Z" fill="#c9c9c9" stroke="#8c8c8c" stroke-width="0.288"/>
+    <path d="M2.88 10.8 L18.72 10.8 C19.118 10.8 19.44 11.122 19.44 11.52 L19.44 16.848 C19.44 17.246 19.118 17.568 18.72 17.568 L2.88 17.568 C2.482 17.568 2.16 17.246 2.16 16.848 L2.16 11.52 C2.16 11.122 2.482 10.8 2.88 10.8 Z" fill="#6e6e6e"/>
+    <text transform="matrix(1 0 0 1 22.536 27.216)" x="0" y="0" xml:space="preserve" font-family="&apos;Droid Sans&apos;, sans-serif" font-size="3.024" font-weight="bold" fill="#d9e6ea"><tspan x="0" y="0">electro:kit</tspan></text>
+    <text transform="matrix(1 0 0 1 23.04 4.464)" x="0" y="0" xml:space="preserve" font-family="&apos;Droid Sans&apos;, sans-serif" font-size="2.16" fill="#ffffff"><tspan x="0" y="0">EKM047 5V</tspan></text>
+    <path d="M40.248 0.648 L44.568 0.648 C45.125 0.648 45.576 1.099 45.576 1.656 L45.576 12.384 C45.576 12.941 45.125 13.392 44.568 13.392 L40.248 13.392 C39.691 13.392 39.24 12.941 39.24 12.384 L39.24 1.656 C39.24 1.099 39.691 0.648 40.248 0.648 Z" fill="none" stroke="#d9e6ea" stroke-width="0.216"/>
+    <path d="M40.248 15.048 L44.568 15.048 C45.125 15.048 45.576 15.499 45.576 16.056 L45.576 26.784 C45.576 27.341 45.125 27.792 44.568 27.792 L40.248 27.792 C39.691 27.792 39.24 27.341 39.24 26.784 L39.24 16.056 C39.24 15.499 39.691 15.048 40.248 15.048 Z" fill="none" stroke="#d9e6ea" stroke-width="0.216"/>
+    <text transform="matrix(1 0 0 1 38.16 7.776)" x="0" y="0" xml:space="preserve" font-family="&apos;Droid Sans&apos;, sans-serif" font-size="2.16" font-weight="bold" fill="#ffffff" text-anchor="end"><tspan x="0" y="0">- GND</tspan></text>
+    <text transform="matrix(1 0 0 1 38.16 22.176)" x="0" y="0" xml:space="preserve" font-family="&apos;Droid Sans&apos;, sans-serif" font-size="2.16" font-weight="bold" fill="#ffffff" text-anchor="end"><tspan x="0" y="0">+ VOUT</tspan></text>
+    <g id="components">
+      <path d="M28.267 11.117 L33.48 11.117 C33.639 11.117 33.768 11.246 33.768 11.405 L33.768 16.942 C33.768 17.101 33.639 17.23 33.48 17.23 L28.267 17.23 C28.108 17.23 27.979 17.101 27.979 16.942 L27.979 11.405 C27.979 11.246 28.108 11.117 28.267 11.117 Z" fill="#262626" stroke="#0d0d0d" stroke-width="0.144"/>
+      <rect x="27.691" y="11.844" width="0.36" height="0.864" fill="#bdbdbd"/>
+      <rect x="33.667" y="11.844" width="0.36" height="0.864" fill="#bdbdbd"/>
+      <rect x="27.691" y="13.716" width="0.36" height="0.864" fill="#bdbdbd"/>
+      <rect x="33.667" y="13.716" width="0.36" height="0.864" fill="#bdbdbd"/>
+      <rect x="27.691" y="15.588" width="0.36" height="0.864" fill="#bdbdbd"/>
+      <rect x="33.667" y="15.588" width="0.36" height="0.864" fill="#bdbdbd"/>
+      <circle cx="28.8" cy="11.916" r="0.252" fill="#6a6a6a"/>
+    </g>
+    <circle id="connector0pin" cx="42.379" cy="3.373" r="1.872" fill="#d4af37" stroke="#8a6d1a" stroke-width="0.216"/>
+    <circle cx="42.379" cy="3.373" r="0.792" fill="#1a1a1a"/>
+    <circle id="connector1pin" cx="42.379" cy="10.573" r="1.872" fill="#d4af37" stroke="#8a6d1a" stroke-width="0.216"/>
+    <circle cx="42.379" cy="10.573" r="0.792" fill="#1a1a1a"/>
+    <circle id="connector2pin" cx="42.379" cy="17.773" r="1.872" fill="#d4af37" stroke="#8a6d1a" stroke-width="0.216"/>
+    <circle cx="42.379" cy="17.773" r="0.792" fill="#1a1a1a"/>
+    <circle id="connector3pin" cx="42.379" cy="24.973" r="1.872" fill="#d4af37" stroke="#8a6d1a" stroke-width="0.216"/>
+    <circle cx="42.379" cy="24.973" r="0.792" fill="#1a1a1a"/>
+  </g>
+</svg>

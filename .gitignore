@@ -1,0 +1,9 @@
+# Fritzing backups and autosaves
+*.bak
+backup/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
