@@ -1,5 +1,6 @@
 # Electrokit USB-C PD-triggermodul (EKM047) - Fritzing parts
 
+https://www.electrokit.com/stromforsorjningskort-pd-trigger-mini-usb-c-5-20v
 Fritzing parts for the Electrokit **EKM047** PD-Trigger Mini USB-C 5-20V (art. no. 41038328).
 One part per output voltage, so the breadboard/schematic/PCB views match how the
 solder bridges are set: **5 V, 9 V, 12 V, 20 V**.
