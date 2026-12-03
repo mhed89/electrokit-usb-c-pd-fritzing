@@ -85,7 +85,6 @@ The build is reproducible; CI fails if the committed `.fzpz` doesn't match `src/
 
 ## Notes
 
-- Custom part by Markus Hedenborn, not an official Fritzing or Electrokit part.
 - Specifications and the bridge table are from the Electrokit product documentation.
 - The pad positions and PCB footprint are as drawn in the part, not measured on a real board.
 
