@@ -43,17 +43,8 @@ before connecting your device.**
 ## Install
 
 1. Download [`fritzing/electrokit-usb-c-pd-triggermodul.fzpz`](fritzing/electrokit-usb-c-pd-triggermodul.fzpz).
-2. In Fritzing: *File > Open* the `.fzpz` (or drag it into the Parts bin) and import all four parts.
+2. In Fritzing: *File > Open* the `.fzpz`.
 3. Search for `EKM047` or `PD-Trigger`.
-
-## Parts
-
-| Part | Bridges closed | moduleId |
-|------|----------------|----------|
-| PD-Trigger Mini USB-C (EKM047) 5V  | none  | `EKM047_PD_Trigger_5V_r8_ModuleID`  |
-| PD-Trigger Mini USB-C (EKM047) 9V  | 1+2+3 | `EKM047_PD_Trigger_9V_r8_ModuleID`  |
-| PD-Trigger Mini USB-C (EKM047) 12V | 1+2   | `EKM047_PD_Trigger_12V_r8_ModuleID` |
-| PD-Trigger Mini USB-C (EKM047) 20V | 1     | `EKM047_PD_Trigger_20V_r8_ModuleID` |
 
 ## Connectors
 
@@ -82,11 +73,6 @@ python3 scripts/validate_part.py fritzing/electrokit-usb-c-pd-triggermodul.fzpz
 ```
 
 The build is reproducible; CI fails if the committed `.fzpz` doesn't match `src/`.
-
-## Notes
-
-- Specifications and the bridge table are from the Electrokit product documentation.
-- The pad positions and PCB footprint are as drawn in the part, not measured on a real board.
 
 ## License
 
